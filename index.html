@@ -27,6 +27,7 @@
             border-radius: 12px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
             overflow: hidden;
+            width: 100%;
         }
 
         /* Progress Bar */
@@ -134,7 +135,8 @@
             border-radius: 12px;
             padding: 20px;
             margin: 20px 0;
-            max-width: 80%;
+            max-width: 100%;
+            width: auto;
         }
 
         .client-name {
@@ -174,6 +176,7 @@
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
             margin: 25px 0;
+            width: 100%;
         }
 
         .options-grid.three-options {
@@ -191,6 +194,9 @@
             color: #1a2b4a;
             transition: all 0.2s ease;
             font-family: inherit;
+            width: 100%;
+            word-wrap: break-word;
+            hyphens: auto;
         }
 
         .option-btn:hover:not(:disabled) {
@@ -360,6 +366,14 @@
 
         /* Responsive */
         @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                border-radius: 8px;
+            }
+
             .content {
                 padding: 25px 20px;
             }
@@ -380,6 +394,19 @@
                 width: 28px;
                 height: 28px;
                 font-size: 12px;
+            }
+
+            .client-message {
+                padding: 15px;
+            }
+
+            .client-text {
+                font-size: 15px;
+            }
+
+            .option-btn {
+                padding: 15px;
+                font-size: 14px;
             }
         }
 
